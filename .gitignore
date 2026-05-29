@@ -1,0 +1,17 @@
+/.git/
+/delivery/
+/maven/
+/npm-cache/
+/npm-prefix/
+
+**/.git/
+**/target/
+**/node_modules/
+**/dist/
+**/unpackage/
+**/.idea/
+**/.vscode/
+**/.DS_Store
+**/.flattened-pom.xml
+
+*.log
